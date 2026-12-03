@@ -53,7 +53,15 @@ My corner of the internet for practical ideas, experiments, and field notes on b
 
 ## MY TOOLBOX
 
-<div align="center">
+### Agentic AI & orchestration
+
+![CrewAI](https://img.shields.io/badge/CrewAI-FF6B4A?style=flat-square&logo=crewai&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white)
+![OpenAI SDK](https://img.shields.io/badge/OpenAI_SDK-412991?style=flat-square&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-6B7280?style=flat-square&logo=protocols.io&logoColor=white)
+
+### Product engineering
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
@@ -66,22 +74,21 @@ My corner of the internet for practical ideas, experiments, and field notes on b
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-</div>
-
 ## A LITTLE ABOUT ME
-
-I'm a software builder with a **Master's in Research in Medical Biosciences** and 10+ years of experience across web development and product engineering. I enjoy working where disciplines meet: software, science, AI, and the messy real-world workflows in between.
-
-I learn by building, prefer useful over flashy, and believe the best way to understand a new technology is to put it to work on a real problem.
-
-## GITHUB PULSE
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=adiraoai&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adiraoai&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+<img src="./about-aditya.png" alt="Aditya Rao — AI engineer and product builder" width="100%" />
 
 </div>
+
+I'm Aditya — a **builder at the intersection of AI, software, and life sciences**. I have a Master's in Research in Medical Biosciences and more than a decade of experience turning ideas into working digital products.
+
+I'm fascinated by the distance between *what technology can do* and *what people can actually use*. These days, I'm closing that gap by building agentic systems, AI-native products, and tools that make complex work feel simpler — from research and lab operations to developer workflows and ecommerce.
+
+I enjoy going deep on the whole stack: understanding the problem, shaping the product, designing the architecture, writing the code, and getting it into the hands of real people. I'm especially interested in agents that do more than chat — systems that can use tools, work across steps, and reliably move meaningful work forward.
+
+**My default mode: stay curious, build the thing, share what I learn, repeat.**
 
 ---
 
