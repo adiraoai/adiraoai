@@ -78,8 +78,6 @@ My corner of the internet for practical ideas, experiments, and field notes on b
 
 <div align="center">
 
-<img src="./about-aditya.png" alt="Aditya Rao — AI engineer and product builder" width="100%" />
-
 </div>
 
 I'm Aditya — a **builder at the intersection of AI, software, and life sciences**. I have a Master's in Research in Medical Biosciences and more than a decade of experience turning ideas into working digital products.
